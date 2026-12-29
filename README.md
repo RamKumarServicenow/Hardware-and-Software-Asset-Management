@@ -33,12 +33,12 @@ An IT asset management solution that tracks who holds each device and whether so
 
 | Item | Details |
 |---|---|
-| Project | 10: Hardware and Software Asset Management |
+| Project | Hardware and Software Asset Management |
 | Category | ITAM |
 | Level | Intermediate |
 | Platform | ServiceNow Personal Developer Instance (PDI) |
-| Author | YOUR NAME |
-| ServiceNow release | YOUR RELEASE |
+| Author | Ram Kumar |
+| ServiceNow release | Brazil |
 | Repository | `servicenow-project-10-it-asset-management` |
 
 ## Business problem
@@ -324,6 +324,3 @@ These tasks can also be created as GitHub Issues.
 
 Start only after all MVP tests pass. Add one improvement that addresses a limitation below.
 
-## Disclaimer
-
-This is an academic learning project built from course starter material in a ServiceNow PDI. It is not a production or client deployment. ServiceNow is a trademark of ServiceNow, Inc.
